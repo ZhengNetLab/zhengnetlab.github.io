@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+<script>
+// Other spellings of the address (SPRECHPROBE, SprechProbe, …) go to the app.
+// The correct spelling is left alone, so this can never loop.
+var first = location.pathname.split('/')[1];
+if (first !== 'Sprechprobe' && first.toLowerCase() === 'sprechprobe') {
+  location.replace('/Sprechprobe/' + location.search + location.hash);
+}
+</script>
+</head>
+<body><p>Page not found. <a href="/Sprechprobe/">Open Sprechprobe</a></p></body>
+</html>
